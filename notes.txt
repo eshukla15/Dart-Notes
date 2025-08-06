@@ -1,0 +1,14 @@
+created empty folder to start my project
+created a virtual env
+    -python -m venv env
+    -myenv\Scripts\activate
+
+now install dependencies as required, for this installed by req.txt together
+
+created backend project to start withh
+    -django-admin startproject backend
+
+now created api app to manage all apis regarding creating user, generating tokens
+added api app
+
+rest first git to make a basic database and form to register user
